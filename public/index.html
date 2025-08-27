@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Talk to Rev - Multilingual Voice Interface</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Language selector -->
+        <div class="language-selector">
+            <select class="language-select" id="languageSelect">
+                <option value="en-US">English</option>
+                <option value="hi-IN">हिंदी</option>
+                <option value="mr-IN">मराठी</option>
+                <option value="gu-IN">ગુજરાતી</option>
+                <option value="pa-IN">ਪੰਜਾਬੀ</option>
+                <option value="bn-IN">বাংলা</option>
+                <option value="ta-IN">தமிழ்</option>
+            </select>
+        </div>
+
+        <!-- Toggle switch in top right -->
+        <div class="toggle-switch">
+            <input type="checkbox" id="modeToggle" class="toggle-input">
+            <label for="modeToggle" class="toggle-label"></label>
+        </div>
+                
+        <!-- Robot icon and title -->
+        <div class="header">
+            <div class="robot-icon">🤖</div>
+            <h1>Talk to Rev</h1>
+        </div>
+                
+        <!-- Main voice button with language indicator -->
+        <div style="position: relative;">
+            <button class="voice-button" id="voiceButton">
+                <svg class="voice-icon" viewBox="0 0 24 24">
+                    <path d="M12 2C13.1 2 14 2.9 14 4V10C14 11.1 13.1 12 12 12S10 11.1 10 10V4C10 2.9 10.9 2 12 2M19 10V12C19 15.9 15.9 19 12 19S5 15.9 5 12V10H7V12C7 14.8 9.2 17 12 17S17 14.8 17 12V10H19Z"/>
+                </svg>
+            </button>
+            <div class="language-indicator" id="languageIndicator">EN</div>
+            <div class="connection-status" id="connectionStatus"></div>
+        </div>
+                
+        <!-- Transcript display -->
+        <div class="transcript-display hidden" id="transcriptDisplay">
+            Your speech will appear here...
+        </div>
+
+        <!-- Status display -->
+        <div class="status" id="status">Click the microphone to start speaking</div>
+
+        <!-- Controls -->
+        <div class="controls">
+            <button class="control-btn" id="clearBtn">Clear Conversation</button>
+            <button class="control-btn" id="interruptBtn">Stop Speaking</button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
